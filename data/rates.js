@@ -35,7 +35,7 @@ window.STAKING_DATA = {
       authorityShort: 'MFSA',
       country: 'Malta',
       licenceDate: '2025-01-27',
-      verifyUrl: 'https://casptracker.eu/?q=okx.com#casp-list',
+      verifyUrl: 'https://casptracker.eu/#q=okx.com',
       prot: { level: 'unknown', short: 'Status not stated', long: 'OKX does not say whether these products are regulated. It calls the rewards variable estimates, not guaranteed, with smart-contract and slashing risk.' },
       unavailable: {
         LINK: 'OKX Europe does not list LINK among its On-chain Earn products.'
@@ -77,7 +77,7 @@ window.STAKING_DATA = {
       authorityShort: 'FMA',
       country: 'Austria',
       licenceDate: '2025-05-28',
-      verifyUrl: 'https://casptracker.eu/?q=bybit.eu#casp-list',
+      verifyUrl: 'https://casptracker.eu/#q=bybit.eu',
       prot: { level: 'none', short: 'Not MiCAR-regulated', long: 'Bybit says Earn is not a MiCAR-regulated product. Subscribing transfers ownership of your assets to Bybit EU GmbH and MiCAR client-asset protections do not apply.' },
       unavailable: {},
       products: {
@@ -143,7 +143,7 @@ window.STAKING_DATA = {
       authorityShort: 'CBI',
       country: 'Ireland',
       licenceDate: '2025-06-25',
-      verifyUrl: 'https://casptracker.eu/?q=kraken.com#casp-list',
+      verifyUrl: 'https://casptracker.eu/#q=kraken.com',
       prot: { level: 'none', short: 'Not regulated in the EEA', long: 'Kraken\'s EEA terms say staking is provided by Payward Commercial Ltd. (British Virgin Islands) and is not a regulated activity in the EEA. Kraken\'s MiCA licence page does not list staking among the licensed services.' },
       unavailable: {
         LINK: 'Kraken offers no LINK staking to clients in the EEA.',
